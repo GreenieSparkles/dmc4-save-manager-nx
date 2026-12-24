@@ -1,0 +1,20 @@
+# Windows
+Thumbs.db
+desktop.ini
+
+# 游戏存档 / 备份 / 压缩包（不要提交）
+savegame.txt
+*.header
+*.nro
+*.nsp
+*.xci
+*.zip
+*.rar
+*.7z
+save_backups/
+backups/
+
+# 调试产物
+_*.txt
+_*.log
+_*.png
