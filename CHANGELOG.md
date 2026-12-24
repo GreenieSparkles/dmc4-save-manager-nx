@@ -1,5 +1,12 @@
 # 更新日志
 
+## 1.6
+
+- 新增简体中文 / English 双语支持，界面内可切换语言（保存在 %APPDATA%\dmc4_save_manager\config.ini 的 language=）。
+- 全部 75+ 条界面文本改为从内嵌语言表读取（另附 dmc4_lang_zh.txt / dmc4_lang_en.txt 文本表）。
+- 修复英文文本文件里 [Help]/[Tutorial]/[Unmodified] 被误当作 key 的问题（解析器只识别 ui.* / help.text / tutorial.text）。
+- 双语语言表的“说明”中补充：不包含任何游戏文件；原项目修复存档问题后停止更新；AI 工具辅助开发（DeepSeek-V4.1-Flash）。
+
 ## 1.5（文档补充）
 
 - 明确说明：原项目 devilmc-nx 1.0 存在存档问题（游戏内无法覆盖已有存档，只能在空槽新建），本工具用于绕过该问题。

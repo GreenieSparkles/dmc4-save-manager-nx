@@ -14,7 +14,7 @@
 | 可见性 | Public |
 | 许可 | MIT（见 LICENSE） |
 | 默认分支 | `main` |
-| 版本 / tag | `v1.5` |
+| 版本 / tag | `v1.6` |
 | GitHub Pages | 不需要（Windows 桌面工具）；可选开启用于说明页 |
 
 **仓库 About 建议：**
@@ -30,7 +30,7 @@
 ```
 <本地目录：DMC4存档管理器-开源\>
 ├─ dmc4_save_manager.bat      双击启动（调用 ps1）
-├─ dmc4_save_manager.ps1      PowerShell + WinForms 主程序（UTF-8 BOM）
+├─ dmc4_save_manager.ps1      PowerShell + WinForms 主程序（含双语文本，UTF-8 BOM）
 ├─ README.md
 ├─ CHANGELOG.md
 ├─ LICENSE                    MIT，版权：Greenie Sparkles（一个没有人看的UP主）
@@ -45,10 +45,10 @@
 ## 3. 上传步骤
 
 ```bash
-cd "D:\主机掌机\NSLITE\DMC4存档管理器-开源"
+cd "<本地目录：DMC4存档管理器-开源>"
 git init -b main
 git add .
-git commit -m "feat: DMC4 存档管理器 1.5（开源）"
+git commit -m "feat: DMC4 存档管理器 1.6（开源）"
 git remote add origin https://github.com/GreenieSparkles/dmc4-save-manager-nx.git
 git branch -M main
 git push -u origin main
@@ -63,8 +63,8 @@ gh repo create GreenieSparkles/dmc4-save-manager-nx --public --source . --remote
 Release：
 
 ```bash
-git tag v1.5
-git push origin v1.5
+git tag v1.6
+git push origin v1.6
 ```
 
 Release 附件：可上传 `dmc4_save_manager.bat` 和 `dmc4_save_manager.ps1` 两个文件。
@@ -74,7 +74,7 @@ Release 附件：可上传 `dmc4_save_manager.bat` 和 `dmc4_save_manager.ps1` �
 ## 4. Release 正文建议
 
 ```
-DMC4 存档管理器 1.5（Windows，PowerShell 原生版）
+DMC4 存档管理器 1.6（Windows，PowerShell 原生版）
 
 针对 jetstrike94/devilmc-nx 方案的鬼泣4 Switch 移植版 1.0 的存档管理工具：
 - 1.0 版存在存档 bug：游戏内无法覆盖已有存档，只能在空槽新建
@@ -99,7 +99,7 @@ QQ群：1107681958
 
 ---
 
-## 5. 自检（1.5 已验证）
+## 5. 自检（1.6 已验证）
 
 - PS1 语法检查通过（PowerShell Parser），GUI 可正常启动；
 - 自动定位 `F:\switch\devilmc-nx\renut\...\savegame.txt` 并读出 16 个槽位；支持界面切换盘符（默认 F:，配置保存在 %APPDATA%\dmc4_save_manager\config.ini）；

@@ -1,0 +1,284 @@
+DMC4 Save Manager 1.5 Text Table (English)
+Translation instructions:
+1. Copy this file to dmc4_lang_en.txt
+2. Only translate the content under each [key]; do not change [key] itself
+3. Keep placeholders {0} {1} {2} {3} {4} (order may be adjusted)
+4. A key can have multiple lines (e.g. help.text / tutorial.text); translate as-is
+5. Lines starting with # are comments and will not be displayed
+[ui.windowTitle]
+DMC4 Save Manager 1.6 (devilmc-nx / reNut)
+
+[ui.title]
+DMC4 Save Manager
+
+[ui.subtitle]
+Devil May Cry 4 Switch Port 1.0 (original game project: jetstrike94/devilmc-nx) · Author: An Unwatched UP Host (Greenie Sparkles)
+
+[ui.language]
+Language:
+
+[ui.groupFile]
+Save File
+
+[ui.groupSlots]
+Save Slots (1–16)
+
+[ui.lblFileNotLoaded]
+No save file loaded
+
+[ui.lblFileStatus]
+File: {0} ({1} bytes) Used {2} / {3} slots {4}
+
+[ui.modified]
+[Modified, unsaved]
+
+[ui.unmodified]
+[Unmodified]
+
+[ui.warn]
+Tip: Back up before modifying (Backup Save (ZIP)); exit the game first; a backup will be made automatically again when saving.
+This tool only keeps "Delete Save (Clear Slot)"; copy/edit-time functions were removed because they previously caused save corruption.
+
+[ui.btnOpen]
+Open Save…
+
+[ui.btnReload]
+Reload
+
+[ui.btnBackup]
+Backup Save (ZIP)
+
+[ui.btnRestore]
+Restore from Backup…
+
+[ui.lblDrive]
+Save Drive (manual input allowed):
+
+[ui.btnScan]
+Scan and Load
+
+[ui.driveHint]
+If the save cannot be found, switch/enter the drive letter and scan again (default F:)
+
+[ui.colSlot]
+Slot
+
+[ui.colStatus]
+Status
+
+[ui.colLocal]
+Save Time (Local UTC+8)
+
+[ui.colUtc]
+Save Time (UTC)
+
+[ui.colNonZero]
+Non-zero Bytes
+
+[ui.colOffset]
+Offset
+
+[ui.btnClear]
+Delete Selected Slot (Clear)
+
+[ui.btnUndo]
+Undo All Changes
+
+[ui.btnSave]
+Save Changes
+
+[ui.btnHelp]
+Help
+
+[ui.btnTutorial]
+Tutorial
+
+[ui.btnMore]
+More Info
+
+[ui.statusReady]
+Ready
+
+[ui.btnOk]
+OK
+
+[ui.btnCancel]
+Cancel
+
+[ui.btnClose]
+Close
+
+[ui.statusSlotEmpty]
+Empty
+
+[ui.statusSlotBad]
+Abnormal (missing header)
+
+[ui.statusSlotUsed]
+Has Save
+
+[ui.msgBadDrive]
+Please enter a drive letter, e.g. F: or G:\ (you can also select from the drop-down list).
+
+[ui.msgNoSaveOnDrive]
+No devilmc-nx savegame.txt was found under {0}.
+
+[ui.msgSelectSlot]
+Please select a slot in the list first.
+
+[ui.ofdSaveTitle]
+Select savegame.txt
+
+[ui.ofdSaveFilter]
+savegame.txt|savegame.txt|All Files|.
+
+[ui.ofdRestoreTitle]
+Select savegame.txt or backup ZIP
+
+[ui.ofdRestoreFilter]
+Backup/Save (savegame.txt; .zip)|savegame.txt;.zip|All Files|.
+
+[ui.statusLoaded]
+Loaded: {0}
+
+[ui.statusNoChanges]
+No changes to save
+
+[ui.statusAutoBackup]
+Automatically backed up before saving: {0}
+
+[ui.statusWritten]
+Written back: {0}
+
+[ui.statusBackupDone]
+Backed up: {0}
+
+[ui.statusRestoredMem]
+Loaded from backup into memory ({0}); click "Save Changes" to write back.
+
+[ui.statusUndone]
+Changes undone
+
+[ui.statusDeleted]
+Deleted slot {0} (not written to file yet; click "Save Changes")
+
+[ui.statusAutoLoadFail]
+Auto-load failed: {0}
+
+[ui.statusNotFound]
+Could not find switch\devilmc-nx\renut...\savegame.txt under {0}; switch the drive and click "Scan and Load", or click "Open Save…".
+
+[ui.msgLoadFail]
+Load failed: {0}
+
+[ui.msgBackupFail]
+Backup failed: {0}
+
+[ui.msgRestoreFail]
+Restore failed: {0}
+
+[ui.msgSaveFail]
+Save failed: {0}
+
+[ui.msgZipNoSave]
+The ZIP does not contain savegame.txt
+
+[ui.msgOpenFirst]
+Please open a save file first to determine the target location
+
+[ui.msgLoadFirst]
+Please load a save first
+
+[ui.confirmUndo]
+Undo all changes and restore to the content last loaded/saved?
+
+[ui.confirmUndoTitle]
+Undo
+
+[ui.confirmDelete]
+Delete slot {0}? This slot will become empty (the entire 0xFE8 record will be zeroed).
+
+[ui.confirmDeleteTitle]
+Delete Save
+
+[ui.confirmSave]
+Write back to the original file? The game must be closed. A backup will be made automatically before saving.
+
+[ui.confirmSaveTitle]
+Save Changes
+
+[ui.msgSlotAlreadyEmpty]
+This slot is already empty.
+
+[ui.moreInfoTitle]
+More Info
+
+[ui.linkProject]
+Original game project:
+
+[ui.linkBili]
+My Bilibili homepage:
+
+[ui.linkGitHub]
+My GitHub homepage:
+
+[ui.linkQQ]
+My QQ group:
+
+[ui.qqGroupText]
+1107681958 (2nd-gen handheld/console games, square dancing, AI gossip, history memes, school/exam prep, postgraduate/civil service exam prep, comprehensive study, patient support group)
+
+[help.text]
+[Help]
+
+Original game project: https://github.com/jetstrike94/devilmc-nx (Devil May Cry 4 Switch Port 1.0)
+The Chinese integrated package resources for this project are provided by me (An Unwatched UP Host).
+Because this 1.0 version has a save bug, this tool was developed.
+
+Features of this tool:
+
+View 16 save slots (status, save time, offset)
+
+Delete saves (clear the selected slot into an empty slot)
+
+Back up saves (ZIP) and restore from backup
+
+Undo changes / save changes
+
+Note: The original 1.0 cannot overwrite existing saves and can only create new saves in empty slots; after deleting an old slot into an empty slot, you can continue saving in the empty slot.
+Note: Copy-slot and edit-time functions were removed because they previously caused save corruption.
+
+Dangerous operation warning: Back up before modifying; the game must be closed while modifying; if the game displays abnormalities, restore from backup.
+
+This tool contains no game files (no game, no save files, etc.).
+The original devilmc-nx 1.0 has a save issue (cannot overwrite existing saves; only new saves in empty slots).
+This tool will stop being updated once the original project updates and fixes the save issue.
+This tool was developed with AI assistance (DeepSeek-V4.1-Flash).
+
+[tutorial.text]
+[Tutorial]
+
+Original game project: https://github.com/jetstrike94/devilmc-nx
+
+Exit the game first.
+
+It is recommended to back up first: click "Backup Save (ZIP)"; backups are saved in F:\save-backups\devilmc-nx.
+
+The tool automatically locates the save by default:
+F:\switch\devilmc-nx\renut<user>\434307DF\00000001\DevilMayCry4\savegame.txt
+If it cannot be found, click "Open Save…", or switch the drive and click "Scan and Load".
+
+1–16 in the list are the 16 save slots; the status may be:
+Has Save / Empty / Abnormal (missing header)
+
+Select a slot and click "Delete Selected Slot (Clear)" — the slot will become empty.
+This step is used to work around the 1.0 "cannot overwrite saves" bug: only empty slots can create new saves.
+
+Click "Save Changes" to write back to the original file; a backup will be made automatically before saving.
+
+If loading is abnormal, use "Restore from Backup…" to recover (either .zip or savegame.txt works).
+
+The tool only makes one kind of modification: "delete slot"; the previous copy/edit-time functions have been removed.
+
+Tip: The game must be closed while modifying. If there is a problem, restore from backup first.
+

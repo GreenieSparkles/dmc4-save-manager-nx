@@ -9,7 +9,7 @@
 > - **本工具将在原项目（devilmc-nx）更新并修复存档问题后停止更新**，届时请直接使用原项目。  
 > - 本工具使用 AI 工具辅助开发（DeepSeek-V4.1-Flash）。
 
-> 当前版本：**1.5** ｜ Windows PowerShell + WinForms，无需安装、不依赖浏览器。
+> 当前版本：**1.6** ｜ Windows PowerShell + WinForms，无需安装、不依赖浏览器。
 
 ---
 
@@ -23,6 +23,7 @@
 - 自动定位默认存档路径（默认 `F:`，可下拉选择或手动输入盘符并记住）；找不到时可手动选择 `savegame.txt`
 - 内置 **说明 / 教程 / 更多信息** 窗口
 - 界面优化：标题栏、分组布局、配色按钮、状态栏
+- **简体中文 / English 双语切换**（界面里的 Language 选择，选择会记住）
 
 ## 使用（教程）
 
@@ -53,7 +54,7 @@
 
 ```
 dmc4_save_manager.bat   双击启动
-dmc4_save_manager.ps1   PowerShell 主程序（需保留 UTF-8 BOM）
+dmc4_save_manager.ps1   PowerShell 主程序（含双语文本，UTF-8 BOM）
 README.md
 CHANGELOG.md
 LICENSE
